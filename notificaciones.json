@@ -1,0 +1,74 @@
+{
+    "id": "testeando limites",
+    "cp": "3260",
+    "CUIT": "30-00000000-8",
+    "domicilio": "25 de Mayo 385-1P",
+    "idreq": "473",
+    "idSeq": "1146",
+    "localidad": "Concepciencao del Uruguay",
+    "provincia": "Entre Rios",
+    "sede": "FCyT",
+    "seqID": "23",
+    "telefono": "03442-431442",
+    "web": "http://www.uader.edu.ar"
+}
+{
+    "id": "testeando limites",
+    "cp": "3260",
+    "CUIT": "30-00000000-8",
+    "domicilio": "25 de Mayo 385-1P",
+    "idreq": "473",
+    "idSeq": "1146",
+    "localidad": "Concepciencao del Uruguay",
+    "provincia": "Entre Rios",
+    "sede": "FCyT",
+    "seqID": "23",
+    "telefono": "03442-431442",
+    "web": "http://www.uader.edu.ar",
+    "log_id": "d99d54cf-9c43-4f56-8bda-1c58bd09f2aa"
+}
+{
+    "id": "testeando limites",
+    "cp": "3260",
+    "CUIT": "30-00000000-8",
+    "domicilio": "25 de Mayo 385-1P",
+    "idreq": "473",
+    "idSeq": "1146",
+    "localidad": "Concepciencao del Uruguay",
+    "provincia": "Entre Rios",
+    "sede": "FCyT",
+    "seqID": "23",
+    "telefono": "03442-431442",
+    "web": "http://www.uader.edu.ar",
+    "log_id": "9e00baaf-45cd-4b2d-b884-fd116765a8dc"
+}
+{
+    "id": "testeando limites",
+    "cp": "3260",
+    "CUIT": "30-00000000-8",
+    "domicilio": "25 de Mayo 385-1P",
+    "idreq": "473",
+    "idSeq": "1146",
+    "localidad": "Concepciencao del Uruguay",
+    "provincia": "Entre Rios",
+    "sede": "FCyT",
+    "seqID": "23",
+    "telefono": "03442-431442",
+    "web": "http://www.uader.edu.ar",
+    "log_id": "d47493f1-e737-4f4c-ac9d-02d4e6997502"
+}
+{
+    "id": "Prueba testeo",
+    "cp": "3260",
+    "CUIT": "30-00000000-8",
+    "domicilio": "25 de Mayo 385-1P",
+    "idreq": "473",
+    "idSeq": "1146",
+    "localidad": "Concepciencao del Uruguay",
+    "provincia": "Entre Rios",
+    "sede": "FCyT",
+    "seqID": "23",
+    "telefono": "03442-431442",
+    "web": "http://www.uader.edu.ar",
+    "log_id": "f9e3c9f1-2a04-4d9c-b410-d8ef0d7719a6"
+}
